@@ -1,0 +1,880 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project Gallery — Best Glass Partitions, LED Bathroom Mirrors, Wardrobes &amp; Railings in Hyderabad | GlassStudio</title>
+  <meta name="description" content="Explore 32 real glass and partition designs by GlassStudio Hyderabad for offices and residential apartments across Gachibowli, Financial District, HITEC City, Kokapet, Jubilee Hills &amp; Manikonda.">
+  <meta name="keywords" content="glassstudio projects gallery, best glass partition designs hyderabad, glass partition gachibowli, glass work financial district, glass partition hitec city, residential glass designs kokapet, led bathroom mirror designs hyderabad, fluted glass partition photos, tinted glass wardrobe designs, balcony glass railing hyderabad">
+  <meta name="geo.region" content="IN-TG">
+  <meta name="geo.placename" content="Hyderabad, Gachibowli, Financial District, HITEC City, Kokapet, Manikonda">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://glassstudio.in/projects/">
+  <link rel="icon" type="image/png" href="../assets/Logo.png">
+
+  <meta property="og:title" content="GlassStudio Project Gallery | Partitions, LED Mirrors, Wardrobes &amp; Railings">
+  <meta property="og:description" content="Browse 32 curated architectural glass installations across offices, luxury bathrooms, wardrobes and balconies in Hyderabad.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://glassstudio.in/projects/">
+  <meta property="og:image" content="https://glassstudio.in/assets/New_project_images/WhatsApp%20Image%202026-12-12%20at%206.42.33%20PM.jpeg">
+
+  <!-- Bootstrap 5.3 CSS & Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="../glassStudio-theme.css">
+  <script src="../analytics.js" defer></script>
+
+  <style>
+    .gallery-toolbar {
+      background: #ffffff;
+      border: 1px solid #e3e9ee;
+      border-radius: 16px;
+      padding: 18px 20px;
+      box-shadow: 0 10px 30px rgba(23, 34, 44, 0.06);
+    }
+    .gallery-filter-btn {
+      border-radius: 999px;
+      padding: 8px 16px;
+      font-size: 13.5px;
+      font-weight: 600;
+      border: 1.5px solid #d5dfe7;
+      background: #ffffff;
+      color: #17222c;
+      transition: all 0.2s ease;
+    }
+    .gallery-filter-btn:hover {
+      border-color: #276b91;
+      color: #276b91;
+    }
+    .gallery-filter-btn.active {
+      background: #276b91;
+      border-color: #276b91;
+      color: #ffffff;
+      box-shadow: 0 6px 16px rgba(39, 107, 145, 0.28);
+    }
+    .gallery-search-box {
+      position: relative;
+      min-width: 240px;
+    }
+    .gallery-search-box i {
+      position: absolute;
+      left: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: #6c7a86;
+    }
+    .gallery-search-box input {
+      padding-left: 38px;
+      border-radius: 999px;
+      border: 1.5px solid #d5dfe7;
+      font-size: 14px;
+      height: 40px;
+    }
+    .gallery-search-box input:focus {
+      border-color: #276b91;
+      box-shadow: 0 0 0 3px rgba(39, 107, 145, 0.14);
+    }
+
+    .project-card {
+      background: #ffffff;
+      border: 1px solid #e6ecf1;
+      border-radius: 16px;
+      overflow: hidden;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      box-shadow: 0 6px 20px rgba(23, 34, 44, 0.05);
+    }
+    .project-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 18px 40px rgba(23, 34, 44, 0.12);
+    }
+    .project-thumb-wrap {
+      position: relative;
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      background: #17222c;
+      cursor: pointer;
+    }
+    .project-thumb-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.45s ease;
+      display: block;
+    }
+    .project-card:hover .project-thumb-wrap img {
+      transform: scale(1.06);
+    }
+    .project-cat-badge {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: rgba(23, 34, 44, 0.84);
+      backdrop-filter: blur(6px);
+      color: #ffffff;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+      padding: 5px 11px;
+      border-radius: 999px;
+    }
+    .project-zoom-hint {
+      position: absolute;
+      right: 12px;
+      bottom: 12px;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.92);
+      color: #17222c;
+      display: grid;
+      place-items: center;
+      font-size: 15px;
+      opacity: 0;
+      transform: translateY(6px);
+      transition: all 0.25s ease;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+    .project-card:hover .project-zoom-hint {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .project-card-body {
+      padding: 16px 18px 18px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .project-card-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: #17222c;
+      margin-bottom: 6px;
+      line-height: 1.35;
+    }
+    .project-card-desc {
+      font-size: 13.5px;
+      color: #5d6874;
+      margin-bottom: 14px;
+      flex: 1;
+      line-height: 1.5;
+    }
+    .project-card-actions {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+    .project-card-actions .btn {
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 7px 12px;
+      border-radius: 8px;
+    }
+
+    /* Lightbox Modal */
+    .lightbox-modal .modal-content {
+      background: #0f171e;
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 18px;
+      overflow: hidden;
+    }
+    .lightbox-stage {
+      position: relative;
+      background: #090e13;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 360px;
+      max-height: 72vh;
+    }
+    .lightbox-stage img {
+      max-width: 100%;
+      max-height: 72vh;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      display: block;
+    }
+    .lightbox-nav-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      background: rgba(15, 23, 30, 0.78);
+      color: #ffffff;
+      display: grid;
+      place-items: center;
+      font-size: 20px;
+      cursor: pointer;
+      transition: background 0.2s;
+      z-index: 5;
+    }
+    .lightbox-nav-btn:hover {
+      background: #276b91;
+      border-color: #276b91;
+    }
+    .lightbox-prev { left: 14px; }
+    .lightbox-next { right: 14px; }
+    .lightbox-counter {
+      position: absolute;
+      bottom: 12px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(15, 23, 30, 0.8);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      color: #d6e4ef;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Sticky Navbar -->
+  <nav class="navbar navbar-expand-lg sticky-top site-navbar px-3 px-lg-5">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="../index.html">
+        <img src="../assets/Logo.png" alt="GlassStudio Logo" class="brand-logo-img">
+        <div class="brand-text">
+          GlassStudio
+          <small>DOOR &amp; PARTITION</small>
+        </div>
+      </a>
+      <button class="navbar-toggler border-0 text-white shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+        <i class="bi bi-list fs-1 text-white"></i>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarCollapse">
+        <ul class="navbar-nav ms-auto py-2 py-lg-0 align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="../products.html">Products</a></li>
+          <li class="nav-item"><a class="nav-link active" href="index.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="../about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="../contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-2 d-flex align-items-center gap-2">
+            <button type="button" class="btn btn-outline-light btn-sm text-uppercase px-3 py-2 fw-semibold" data-bs-toggle="modal" data-bs-target="#homeQuoteModal">
+              Get Quote
+            </button>
+            <button type="button" class="search-nav-btn" data-bs-toggle="modal" data-bs-target="#siteSearchModal" title="Search doors, partitions, glass work...">
+              <i class="bi bi-search"></i> Search
+            </button>
+          </li>
+        </ul>
+        <div class="nav-social-buttons ms-lg-4 d-flex align-items-center">
+          <a class="btn-social fb" href="https://www.facebook.com/profile.php?id=61592237829222" target="_blank" rel="noreferrer" title="Facebook - GlassStudio"><i class="bi bi-facebook"></i></a>
+          <a class="btn-social insta" href="https://www.instagram.com/glassstudio.in/" target="_blank" rel="noreferrer" title="Instagram - @glassstudio.in"><i class="bi bi-instagram"></i></a>
+          <a class="btn-social twitter" href="https://x.com/GlassStudioin" target="_blank" rel="noreferrer" title="X (Twitter) - @GlassStudioin"><i class="bi bi-twitter-x"></i></a>
+          <a class="btn-social phone ms-1" href="tel:+919266472817" title="Call Us"><i class="bi bi-telephone-fill"></i></a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Hero Header -->
+  <header class="page-hero-header">
+    <div class="container">
+      <h1>Project Inspiration &amp; Work Gallery</h1>
+      <p>32 Curated Installations — Glass Partitions, LED Bathroom Mirrors, Glass Wardrobes, Railings &amp; Commercial Facades</p>
+    </div>
+  </header>
+
+  <!-- Interactive Gallery Section -->
+  <section class="container py-5">
+    <!-- Filter & Search Toolbar -->
+    <div class="gallery-toolbar mb-4">
+      <div class="d-flex flex-wrap align-items-center justify-content-between gap-3">
+        <div class="d-flex flex-wrap gap-2" id="galleryFilterBar" role="group" aria-label="Filter projects by category">
+          <button type="button" class="gallery-filter-btn active" data-category="all">All Projects (32)</button>
+          <button type="button" class="gallery-filter-btn" data-category="partitions">Glass Partitions (13)</button>
+          <button type="button" class="gallery-filter-btn" data-category="mirrors">LED Mirrors &amp; Mirror Walls (6)</button>
+          <button type="button" class="gallery-filter-btn" data-category="wardrobes">Wardrobes &amp; Finishes (7)</button>
+          <button type="button" class="gallery-filter-btn" data-category="railings">Railings &amp; Facades (6)</button>
+        </div>
+        <div class="gallery-search-box">
+          <i class="bi bi-search"></i>
+          <input type="text" id="galleryTextFilter" class="form-control" placeholder="Filter by style (e.g. fluted, led, gold)..." autocomplete="off">
+        </div>
+      </div>
+      <div class="d-flex align-items-center justify-content-between mt-3 pt-2 border-top small text-muted">
+        <span id="galleryCountStatus">Showing all 32 project designs</span>
+        <span>Click any photo to inspect full screen</span>
+      </div>
+    </div>
+
+    <!-- Gallery Grid -->
+    <div class="row g-4" id="projectsGalleryGrid"></div>
+
+    <!-- Empty State -->
+    <div id="galleryEmptyState" class="text-center py-5 d-none">
+      <i class="bi bi-images fs-1 text-muted mb-2 d-block"></i>
+      <h4 class="fw-bold dark_color">No matching project photos</h4>
+      <p class="text-muted mb-3">Try clearing the filter or contact us with your custom design reference.</p>
+      <button type="button" class="btn btn-dark btn-sm px-4" id="resetGalleryFilterBtn">Show All 32 Projects</button>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="container-fluid py-5 text-center text-white" style="background: linear-gradient(135deg, #17222c 0%, #205575 50%, #276b91 100%);">
+    <div class="container">
+      <h2 class="text-white fs-32px fw-bold mb-3">Like Any Design Above for Your Home or Office in Hyderabad?</h2>
+      <p class="text-white-50 fs-17px mb-4 max-w-700 mx-auto">Send a screenshot or rough site dimensions on WhatsApp. Our Manikonda fabrication team visits your site for exact measurements and sample display.</p>
+      <div class="d-flex justify-content-center gap-3 flex-wrap">
+        <a href="https://api.whatsapp.com/send?phone=+919266472817&text=Hi%20GlassStudio,%20I%20saw%20your%20Project%20Gallery%20and%20want%20a%20quote." target="_blank" rel="noreferrer" class="btn btn-success btn-lg px-4 fw-bold">
+          <i class="bi bi-whatsapp me-2"></i>WhatsApp Your Reference
+        </a>
+        <a href="tel:+919266472817" class="btn btn-outline-light btn-lg px-4 fw-bold">
+          <i class="bi bi-telephone-fill me-2"></i>+91 92664 72817
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer_main">
+    <div class="container-fluid footer_top text-light">
+      <div class="container">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-5 col-md-6 section1">
+            <h3 class="text-white fw-700 fs-20px mb-3">GLASSSTUDIO INDIA.</h3>
+            <p class="mb-2">Mahalneknapur, Manikonda, Hyderabad, Telangana - 500089</p>
+            <p class="mb-2"><a href="mailto:glassstudiowork@gmail.com" class="text-white text-decoration-none me-3"><i class="bi bi-envelope-open me-2"></i>glassstudiowork@gmail.com</a> | <span><i class="bi bi-telephone me-1"></i>+91 92664 72817</span></p>
+            <div class="d-flex align-items-center gap-2 mt-3">
+              <a href="https://www.facebook.com/profile.php?id=61592237829222" target="_blank" rel="noreferrer" class="btn btn-sm btn-light py-1 px-2" title="Facebook">
+                <i class="bi bi-facebook text-primary"></i>
+              </a>
+              <a href="https://www.instagram.com/glassstudio.in/" target="_blank" rel="noreferrer" class="btn btn-sm btn-light py-1 px-2" title="Instagram">
+                <i class="bi bi-instagram text-danger"></i>
+              </a>
+              <a href="https://x.com/GlassStudioin" target="_blank" rel="noreferrer" class="btn btn-sm btn-light py-1 px-2" title="X - @GlassStudioin">
+                <i class="bi bi-twitter-x text-dark"></i>
+              </a>
+              <a href="https://glassstudio.in" class="text-white text-decoration-none ms-2 fw-semibold fs-14px">
+                <i class="bi bi-globe me-1"></i>glassstudio.in
+              </a>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <h4 class="text-white fs-18px fw-600 mb-3">EXPLORE</h4>
+            <ul class="list-unstyled mb-0 lh-lg fs-15px">
+              <li><a href="../index.html" class="text-white-50">&rarr; Home</a></li>
+              <li><a href="../products.html" class="text-white-50">&rarr; Products Range</a></li>
+              <li><a href="../glass-partition-hyderabad/index.html" class="text-white-50">&rarr; Glass Partition in Hyderabad</a></li>
+              <li><a href="../led-bathroom-mirror-hyderabad/index.html" class="text-white-50">&rarr; LED Bathroom Mirrors</a></li>
+              <li><a href="../sitemap.html" class="text-white-50">&rarr; Sitemap</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-4 col-md-12 section2 text-lg-end">
+            <img src="../assets/Logo.png" alt="GlassStudio" style="max-height: 55px; width: auto; background: #ffffff; padding: 6px 14px; border-radius: 8px; box-shadow: 0 4px 14px rgba(0,0,0,0.25);" class="img-fluid mb-2">
+            <div class="text-white fw-bold">GlassStudio Door &amp; Partition</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="container-fluid footer_bottom text-light">
+      <div class="container text-center">
+        <p class="mb-0 text-white">2026 all &copy; Reserved in GlassStudio Door &amp; Partition Systems</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="modal fade lightbox-modal" id="projectLightboxModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+      <div class="modal-content">
+        <div class="lightbox-stage">
+          <button type="button" class="btn-close btn-close-white position-absolute top-0 end-0 m-3 z-3" data-bs-dismiss="modal" aria-label="Close"></button>
+          <button type="button" class="lightbox-nav-btn lightbox-prev" id="lightboxPrevBtn" aria-label="Previous image">
+            <i class="bi bi-chevron-left"></i>
+          </button>
+          <img id="lightboxImg" src="" alt="GlassStudio Project">
+          <button type="button" class="lightbox-nav-btn lightbox-next" id="lightboxNextBtn" aria-label="Next image">
+            <i class="bi bi-chevron-right"></i>
+          </button>
+          <span class="lightbox-counter" id="lightboxCounter">1 / 32</span>
+        </div>
+        <div class="p-3 p-md-4 d-flex flex-wrap align-items-center justify-content-between gap-3">
+          <div>
+            <span class="badge mb-2" style="background-color: #276b91;" id="lightboxCategoryBadge">Category</span>
+            <h4 class="text-white fw-bold mb-1" id="lightboxTitle"></h4>
+            <p class="text-white-50 small mb-0" id="lightboxDesc"></p>
+          </div>
+          <div class="d-flex gap-2 flex-wrap">
+            <a id="lightboxPageLink" href="/products.html" class="btn btn-outline-light btn-sm px-3 py-2 fw-semibold">Explore Service</a>
+            <a id="lightboxWaBtn" href="https://api.whatsapp.com/send?phone=+919266472817" target="_blank" rel="noreferrer" class="btn btn-success btn-sm px-3 py-2 fw-semibold">
+              <i class="bi bi-whatsapp me-1"></i> Quote Similar Design
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lead Modal -->
+  <div class="modal fade" id="homeQuoteModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content border-0">
+        <div class="custom_popup modal-body text-center">
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          <img src="../assets/Logo.png" alt="GlassStudio" style="height: 50px; width: auto;" class="mb-3">
+          <h4 class="dark_color fw-bold mb-3">Request Fast Quotation</h4>
+          <p class="gray_color mb-4">Call our direct engineering desk or chat on WhatsApp:</p>
+          <a href="tel:+919266472817" class="btn btn-dark btn-lg px-4 me-2 mb-2"><i class="bi bi-telephone-fill me-2"></i>+91 92664 72817</a>
+          <a href="https://api.whatsapp.com/send?phone=+919266472817" class="btn btn-success btn-lg px-4 mb-2"><i class="bi bi-whatsapp me-2"></i>WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Search Modal -->
+  <div class="modal fade site-search-modal" id="siteSearchModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="site-search-input-wrapper d-flex align-items-center">
+          <i class="bi bi-search site-search-icon"></i>
+          <input type="text" id="siteSearchInput" class="site-search-input" placeholder="Search glass work, doors, partitions, LED mirrors, localities..." autocomplete="off">
+          <button type="button" class="btn-close ms-2" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4" style="max-height: 480px; overflow-y: auto;">
+          <div id="defaultSearchSuggestions">
+            <p class="text-muted small fw-bold text-uppercase mb-2 letter-spacing-1">Popular Searches:</p>
+            <div class="mb-4">
+              <span class="search-quick-tag" onclick="fillSearchQuery('glass partition')"><i class="bi bi-grid me-1"></i> Glass Partition</span>
+              <span class="search-quick-tag" onclick="fillSearchQuery('led bathroom mirror')"><i class="bi bi-brightness-high me-1"></i> LED Bathroom Mirror</span>
+              <span class="search-quick-tag" onclick="fillSearchQuery('doors')"><i class="bi bi-door-closed me-1"></i> Sliding Doors</span>
+              <span class="search-quick-tag" onclick="fillSearchQuery('shower')"><i class="bi bi-droplet me-1"></i> Shower Cubicles</span>
+              <span class="search-quick-tag" onclick="fillSearchQuery('railing')"><i class="bi bi-shield me-1"></i> Balcony Railings</span>
+              <span class="search-quick-tag" onclick="fillSearchQuery('wardrobe')"><i class="bi bi-columns me-1"></i> Glass Wardrobes</span>
+            </div>
+          </div>
+          <div id="siteSearchResults"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://api.whatsapp.com/send?phone=+919266472817&text=Hi%20GlassStudio,%20I%20am%20browsing%20your%20Project%20Gallery." class="whatsapp-float-btn" target="_blank" rel="noreferrer" title="Chat on WhatsApp">
+    <i class="bi bi-whatsapp"></i>
+  </a>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../glassStudio-app.js"></script>
+  <script>
+    (function () {
+      const PROJECTS_DATA = [
+        // 13 Glass Partitions
+        {
+          file: "WhatsApp Image 2026-12-12 at 6.42.33 PM.jpeg",
+          title: "Matte Black Grid Boardroom Glass Partition",
+          category: "partitions",
+          badge: "Glass Partition",
+          url: "/glass-partition-hyderabad/",
+          desc: "Slim black aluminium grid partition with clear toughened glass and hinged conference door."
+        },
+        {
+          file: "WhatsApp Image 2026-12-12 at 6.42.21 PM (1).jpeg",
+          title: "Corporate Office Conference Glass Partition",
+          category: "partitions",
+          badge: "Glass Partition",
+          url: "/office-glass-partition-hyderabad/",
+          desc: "Floor-to-ceiling frameless acoustic glass wall dividing open workstations from meeting space."
+        },
+        {
+          file: "WhatsApp Image 2026-12-12 at 6.42.21 PM.jpeg",
+          title: "Full-Height Acoustic Office Cabin Wall",
+          category: "partitions",
+          badge: "Glass Partition",
+          url: "/office-glass-partition-hyderabad/",
+          desc: "Slim-profile floor-to-ceiling office glazing keeping workspaces bright and sound-insulated."
+        },
+        {
+          file: "WhatsApp Image 2026-12-12 at 6.42.26 PM.jpeg",
+          title: "Gradient Frosted & Striped Office Partition",
+          category: "partitions",
+          badge: "Glass Partition",
+          url: "/glass-partition-hyderabad/",
+          desc: "Architectural black-frame partition with custom gradient frosted privacy glass and pull handles."
+        },
+        {
+          file: "WhatsApp Image 2026-12-12 at 6.42.31 PM (1).jpeg",
+          title: "Fluted Glass Living-Dining Sliding Partition",
+          category: "partitions",
+          badge: "Glass Partition",
+          url: "/glass-partition-hyderabad/",
+          desc: "Top-hung black grid sliding divider with fluted glass panels between living room and dining."
+        },
+        {
+          file: "WhatsApp Image 2026-12-12 at 6.42.29 PM.jpeg",
+          title: "Fluted Glass & Rattan Black Grid Slider",
+          category: "partitions",
+          badge: "Glass Partition",
+          url: "/aluminium-partition-hyderabad/",
+          desc: "Bespoke designer sliding partition combining reeded fluted glass and cane-textured panels."
+        },
+        {
+          file: "WhatsApp Image 2026-12-12 at 6.42.27 PM.jpeg",
+          title: "Black Aluminium Grid Kitchen & Studio Divider",
+          category: "partitions",
+          badge: "Glass Partition",
+          url: "/aluminium-partition-hyderabad/",
+          desc: "Clear toughened glass in matte black grid frame separating kitchen counter and studio workspace."
+        },
+        {
+          file: "WhatsApp Image 2026-12-12 at 6.42.25 PM.jpeg",
+          title: "Studio Office Black Grid Glass Partition",
+          category: "partitions",
+          badge: "Glass Partition",
+          url: "/aluminium-partition-hyderabad/",
+          desc: "Designer workspace glass partition with slim black mullions creating a private executive zone."
+        },
+        {
+          file: "WhatsApp Image 2026-12-12 at 6.42.19 PM.jpeg",
+          title: "Gold PVD Metal & Mirror Living Room Partition",
+          category: "partitions",
+          badge: "Glass Partition",
+          url: "/glass-partition-hyderabad/",
+          desc: "Luxury vertical gold PVD divider with circular mirror accent for modern foyers and lounges."
+        },
+        {
+          file: "WhatsApp Image 2026-12-12 at 6.42.20 PM (1).jpeg",
+          title: "Designer Gold Arch Decorative Partition",
+          category: "partitions",
+          badge: "Glass Partition",
+          url: "/glass-partition-hyderabad/",
+          desc: "Sculptural champagne-gold metal and fluted glass screen with built-in display shelves."
+        },
+        {
+          file: "WhatsApp Image 2026-12-12 at 6.42.20 PM.jpeg",
+          title: "Fluted Glass & Heritage Art Gold Partition",
+          category: "partitions",
+          badge: "Glass Partition",
+          url: "/glass-partition-hyderabad/",
+          desc: "Custom oval and capsule fluted glass divider paired with printed heritage art panels."
+        },
+        {
+          file: "WhatsApp Image 2026-12-12 at 6.42.26 PM (1).jpeg",
+          title: "Bronze Frame Textured Decorative Glass Screen",
+          category: "partitions",
+          badge: "Glass Partition",
+          url: "/custom-glass-work-hyderabad/",
+          desc: "Cross-etched decorative privacy glass framed in warm bronze aluminium profiles."
+        },
+        {
+          file: "WhatsApp Image 2026-12-12 at 6.42.24 PM.jpeg",
+          title: "On-Site Office Glass Partition Installation",
+          category: "partitions",
+          badge: "Glass Partition",
+          url: "/glass-partition-hyderabad/",
+          desc: "Precision on-site assembly and laser-levelled installation of full-height office glass walls."
+        },
+
+        // 6 LED Bathroom Mirrors & Mirror Walls
+        {
+          file: "WhatsApp Image 2026-12-12 at 6.42.34 PM (1).jpeg",
+          title: "Wide Double-Vanity LED Bathroom Mirror",
+          category: "mirrors",
+          badge: "LED Bathroom Mirror",
+          url: "/led-bathroom-mirror-hyderabad/",
+          desc: "Extra-wide dual-lit front & backlit LED bathroom mirror with triple touch controls over double basin."
+        },
+        {
+          file: "WhatsApp Image 2026-12-12 at 6.42.32 PM (2).jpeg",
+          title: "Oval Dual-Lit Touch LED Bathroom Mirror",
+          category: "mirrors",
+          badge: "LED Bathroom Mirror",
+          url: "/led-bathroom-mirror-hyderabad/",
+          desc: "Warm-glow backlit and front-lit oval vanity mirror with 3-colour touch dimming on dark marble."
+        },
+        {
+          file: "WhatsApp Image 2026-12-12 at 6.42.27 PM (2).jpeg",
+          title: "Capsule Touch LED Mirror on Fluted Wall",
+          category: "mirrors",
+          badge: "LED Bathroom Mirror",
+          url: "/led-bathroom-mirror-hyderabad/",
+          desc: "Gold-trimmed capsule LED bathroom mirror with touch switch & anti-fog option on fluted stone."
+        },
+        {
+          file: "WhatsApp Image 2026-12-12 at 6.42.31 PM.jpeg",
+          title: "Rectangle Backlit & Front-Lit LED Vanity Mirror",
+          category: "mirrors",
+          badge: "LED Bathroom Mirror",
+          url: "/led-bathroom-mirror-hyderabad/",
+          desc: "Custom-sized tall bathroom mirror with ambient warm backlight and bright front LED ring."
+        },
+        {
+          file: "WhatsApp Image 2026-12-12 at 6.42.34 PM (2).jpeg",
+          title: "Capsule LED Mirror with Digital Clock Display",
+          category: "mirrors",
+          badge: "LED Bathroom Mirror",
+          url: "/led-bathroom-mirror-hyderabad/",
+          desc: "Smart capsule bathroom mirror featuring perimeter cool-white LED, digital clock and touch controls."
+        },
+        {
+          file: "WhatsApp Image 2026-12-12 at 6.42.34 PM.jpeg",
+          title: "Black Aluminium Grid Bevelled Mirror Feature Wall",
+          category: "mirrors",
+          badge: "Mirror Wall",
+          url: "/mirror-installation-hyderabad/",
+          desc: "Architectural grid-framed bevelled mirror installation expanding light and depth in dining spaces."
+        },
+
+        // 7 Wardrobes & Glass Finishes
+        {
+          file: "WhatsApp Image 2026-12-12 at 6.42.30 PM.jpeg",
+          title: "Smoked Bronze Glass Sliding Wardrobe",
+          category: "wardrobes",
+          badge: "Wardrobe Glass",
+          url: "/products.html",
+          desc: "Full-height tinted bronze glass wardrobe shutters with integrated warm internal LED lighting."
+        },
+        {
+          file: "WhatsApp Image 2026-12-12 at 6.42.33 PM (2).jpeg",
+          title: "Walk-In Smoked Grey Glass Sliding Wardrobe",
+          category: "wardrobes",
+          badge: "Wardrobe Glass",
+          url: "/products.html",
+          desc: "Ultra-slim matte black aluminium frames with smoky grey toughened glass sliding shutters."
+        },
+        {
+          file: "WhatsApp Image 2026-12-12 at 6.42.32 PM (1).jpeg",
+          title: "L-Shaped Openable Tinted Glass Wardrobe",
+          category: "wardrobes",
+          badge: "Wardrobe Glass",
+          url: "/products.html",
+          desc: "Corner walk-in closet with bronze-tinted hinged glass shutters and concealed LED shelf profiles."
+        },
+        {
+          file: "WhatsApp Image 2026-12-12 at 6.42.27 PM (1).jpeg",
+          title: "Tinted Bronze & Frosted Wardrobe Shutters",
+          category: "wardrobes",
+          badge: "Wardrobe Glass",
+          url: "/products.html",
+          desc: "Combination of clear bronze and frosted glass wardrobe doors with warm ambient strip illumination."
+        },
+        {
+          file: "WhatsApp Image 2026-12-12 at 6.42.25 PM (1).jpeg",
+          title: "Fluted & Patterned Glass LED Wardrobe",
+          category: "wardrobes",
+          badge: "Wardrobe Glass",
+          url: "/products.html",
+          desc: "Bespoke fluted glass and textured decorative centre panel wardrobe with vertical LED profiles."
+        },
+        {
+          file: "WhatsApp Image 2026-12-12 at 6.42.26 PM (2).jpeg",
+          title: "Etched Floral Mirror Sliding Wardrobe",
+          category: "wardrobes",
+          badge: "Wardrobe Glass",
+          url: "/products.html",
+          desc: "Custom sandblasted floral mirror sliding wardrobe shutters paired with matching wall mirror."
+        },
+        {
+          file: "WhatsApp Image 2026-12-12 at 6.42.25 PM (2).jpeg",
+          title: "Architectural Glass & Mirror Swatch Chart",
+          category: "wardrobes",
+          badge: "Glass Finishes",
+          url: "/custom-glass-work-hyderabad/",
+          desc: "Selection of transparent, translucent, lacquered opaque, tinted mirror and embossed glass options."
+        },
+
+        // 6 Railings & Commercial Facades
+        {
+          file: "WhatsApp Image 2026-12-12 at 6.42.32 PM.jpeg",
+          title: "Top-Rail Toughened Balcony Glass Railing",
+          category: "railings",
+          badge: "Glass Railing",
+          url: "/balcony-glass-railing-hyderabad/",
+          desc: "High-rise apartment balcony railings with 12mm toughened safety glass and brushed SS handrail."
+        },
+        {
+          file: "WhatsApp Image 2026-12-12 at 6.42.33 PM (1).jpeg",
+          title: "Frameless Glass Balustrades for Apartments",
+          category: "railings",
+          badge: "Glass Railing",
+          url: "/balcony-glass-railing-hyderabad/",
+          desc: "Continuous bottom-shoe frameless balcony glass railings for multi-storey residential towers."
+        },
+        {
+          file: "WhatsApp Image 2026-12-12 at 6.42.29 PM (1).jpeg",
+          title: "Clear Toughened Balcony Glass Railings",
+          category: "railings",
+          badge: "Glass Railing",
+          url: "/glass-railing-hyderabad/",
+          desc: "Minimalist clear glass terrace and balcony balustrades preserving unobstructed outdoor views."
+        },
+        {
+          file: "WhatsApp Image 2026-12-12 at 6.42.24 PM (2).jpeg",
+          title: "Multi-Floor Residential Balcony Glazing",
+          category: "railings",
+          badge: "Glass Railing",
+          url: "/balcony-glass-railing-hyderabad/",
+          desc: "Turnkey apartment project supply of balcony glass railings and sliding door glazing."
+        },
+        {
+          file: "WhatsApp Image 2026-12-12 at 6.42.23 PM.jpeg",
+          title: "Commercial Structural Curtain Glass Facade",
+          category: "railings",
+          badge: "Commercial Facade",
+          url: "/commercial-glass-contractor-hyderabad/",
+          desc: "Reflective blue-tinted DGU structural curtain wall glazing for multi-storey commercial buildings."
+        },
+        {
+          file: "WhatsApp Image 2026-12-12 at 6.42.24 PM (1).jpeg",
+          title: "Showroom Structural Glazing & Glass Railing Entrance",
+          category: "railings",
+          badge: "Commercial Facade",
+          url: "/shop-front-glass-hyderabad/",
+          desc: "Double-height commercial glass elevation with canopy and frameless staircase glass railings."
+        }
+      ];
+
+      const grid = document.getElementById("projectsGalleryGrid");
+      const countStatus = document.getElementById("galleryCountStatus");
+      const emptyState = document.getElementById("galleryEmptyState");
+      const textFilter = document.getElementById("galleryTextFilter");
+      const filterBtns = document.querySelectorAll(".gallery-filter-btn");
+      const resetBtn = document.getElementById("resetGalleryFilterBtn");
+
+      const lightboxModalElem = document.getElementById("projectLightboxModal");
+      const lightboxModal = bootstrap.Modal.getOrCreateInstance(lightboxModalElem);
+      const lightboxImg = document.getElementById("lightboxImg");
+      const lightboxTitle = document.getElementById("lightboxTitle");
+      const lightboxDesc = document.getElementById("lightboxDesc");
+      const lightboxBadge = document.getElementById("lightboxCategoryBadge");
+      const lightboxCounter = document.getElementById("lightboxCounter");
+      const lightboxPageLink = document.getElementById("lightboxPageLink");
+      const lightboxWaBtn = document.getElementById("lightboxWaBtn");
+
+      let activeCategory = "all";
+      let filteredItems = PROJECTS_DATA.slice();
+      let currentLightboxIndex = 0;
+
+      function getImgSrc(file) {
+        return "../assets/New_project_images/" + encodeURIComponent(file);
+      }
+
+      function renderGrid() {
+        const query = (textFilter.value || "").trim().toLowerCase();
+        filteredItems = PROJECTS_DATA.filter(item => {
+          const catMatch = activeCategory === "all" || item.category === activeCategory;
+          const textMatch = !query ||
+            item.title.toLowerCase().includes(query) ||
+            item.desc.toLowerCase().includes(query) ||
+            item.badge.toLowerCase().includes(query);
+          return catMatch && textMatch;
+        });
+
+        countStatus.textContent = filteredItems.length === PROJECTS_DATA.length
+          ? `Showing all ${PROJECTS_DATA.length} project designs`
+          : `Showing ${filteredItems.length} of ${PROJECTS_DATA.length} project designs`;
+
+        if (filteredItems.length === 0) {
+          grid.innerHTML = "";
+          emptyState.classList.remove("d-none");
+          return;
+        }
+        emptyState.classList.add("d-none");
+
+        grid.innerHTML = filteredItems.map((item, idx) => {
+          const src = getImgSrc(item.file);
+          const waUrl = "https://api.whatsapp.com/send?phone=+919266472817&text=" +
+            encodeURIComponent("Hi GlassStudio, I liked \"" + item.title + "\" from your Project Gallery and would like a quote in Hyderabad.");
+          return `
+            <div class="col-lg-4 col-md-6">
+              <article class="project-card">
+                <div class="project-thumb-wrap" data-lb-index="${idx}" role="button" tabindex="0" aria-label="View ${item.title}">
+                  <img src="${src}" alt="${item.title} - GlassStudio Hyderabad" loading="lazy" decoding="async">
+                  <span class="project-cat-badge">${item.badge}</span>
+                  <span class="project-zoom-hint"><i class="bi bi-arrows-fullscreen"></i></span>
+                </div>
+                <div class="project-card-body">
+                  <h3 class="project-card-title">${item.title}</h3>
+                  <p class="project-card-desc">${item.desc}</p>
+                  <div class="project-card-actions">
+                    <button type="button" class="btn btn-outline-dark flex-fill" data-lb-index="${idx}">
+                      <i class="bi bi-eye me-1"></i> Preview
+                    </button>
+                    <a href="${waUrl}" target="_blank" rel="noreferrer" class="btn btn-success flex-fill">
+                      <i class="bi bi-whatsapp me-1"></i> Enquire
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          `;
+        }).join("");
+      }
+
+      function showLightboxAt(index) {
+        if (filteredItems.length === 0) return;
+        currentLightboxIndex = (index + filteredItems.length) % filteredItems.length;
+        const item = filteredItems[currentLightboxIndex];
+        lightboxImg.src = getImgSrc(item.file);
+        lightboxImg.alt = item.title;
+        lightboxTitle.textContent = item.title;
+        lightboxDesc.textContent = item.desc;
+        lightboxBadge.textContent = item.badge;
+        lightboxCounter.textContent = (currentLightboxIndex + 1) + " / " + filteredItems.length;
+        lightboxPageLink.href = ".." + item.url + (item.url.endsWith("/") ? "index.html" : "");
+        lightboxWaBtn.href = "https://api.whatsapp.com/send?phone=+919266472817&text=" +
+          encodeURIComponent("Hi GlassStudio, I want a quote for a design similar to \"" + item.title + "\" in Hyderabad.");
+      }
+
+      grid.addEventListener("click", (e) => {
+        const trigger = e.target.closest("[data-lb-index]");
+        if (!trigger) return;
+        showLightboxAt(parseInt(trigger.dataset.lbIndex, 10));
+        lightboxModal.show();
+      });
+
+      grid.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          const trigger = e.target.closest("[data-lb-index]");
+          if (!trigger) return;
+          e.preventDefault();
+          showLightboxAt(parseInt(trigger.dataset.lbIndex, 10));
+          lightboxModal.show();
+        }
+      });
+
+      document.getElementById("lightboxPrevBtn").addEventListener("click", () => showLightboxAt(currentLightboxIndex - 1));
+      document.getElementById("lightboxNextBtn").addEventListener("click", () => showLightboxAt(currentLightboxIndex + 1));
+
+      document.addEventListener("keydown", (e) => {
+        if (!lightboxModalElem.classList.contains("show")) return;
+        if (e.key === "ArrowLeft") showLightboxAt(currentLightboxIndex - 1);
+        if (e.key === "ArrowRight") showLightboxAt(currentLightboxIndex + 1);
+      });
+
+      filterBtns.forEach(btn => {
+        btn.addEventListener("click", () => {
+          filterBtns.forEach(b => b.classList.remove("active"));
+          btn.classList.add("active");
+          activeCategory = btn.dataset.category;
+          renderGrid();
+        });
+      });
+
+      textFilter.addEventListener("input", renderGrid);
+
+      if (resetBtn) {
+        resetBtn.addEventListener("click", () => {
+          textFilter.value = "";
+          activeCategory = "all";
+          filterBtns.forEach(b => b.classList.toggle("active", b.dataset.category === "all"));
+          renderGrid();
+        });
+      }
+
+      renderGrid();
+    })();
+  </script>
+</body>
+</html>

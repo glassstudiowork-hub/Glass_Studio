@@ -3,6 +3,18 @@
  * Sticky Navbar, Dropdowns, Continuous Track, Multi-select Form & Modals
  */
 
+const SITE_BASE_URL = (document.currentScript && document.currentScript.src)
+  ? document.currentScript.src.replace(/[^/]*$/, '')
+  : '/';
+
+function resolveSiteUrl(url) {
+  if (!url || url.startsWith('#') || window.location.protocol !== 'file:') return url;
+  if (!url.startsWith('/')) return url;
+  let rel = url.slice(1);
+  if (!rel || rel.endsWith('/')) rel += 'index.html';
+  return SITE_BASE_URL + rel;
+}
+
 document.addEventListener('DOMContentLoaded', () => {
   // 1. Sticky Navbar on Scroll
   const navbar = document.querySelector('.site-navbar');
@@ -277,6 +289,210 @@ document.addEventListener('DOMContentLoaded', () => {
       desc: 'Decorative mirrors and bevelled mirror panels make rooms feel larger and brighter. We cut, bevel and install mirrors to your design.',
       specs: ['Bevelled, tinted or antique mirror options', 'Custom shapes and diamond patterns', 'Polished edges and safe fixing', 'LED-backlit mirrors available'],
       ideal: 'Living rooms, dining walls, bathrooms, gyms, salons'
+    },
+    'GLASS PARTITION': {
+      badge: 'Partitions',
+      desc: 'Made-to-measure glass partitions for offices, living rooms, kitchens and commercial interiors across Hyderabad. Available in frameless toughened glass or slim black aluminium grid frames.',
+      specs: ['10mm / 12mm toughened or acoustic double-glazed glass', 'Clear, fluted (reeded), frosted or tinted finishes', 'Slim black, bronze or silver aluminium profiles', 'Swing, hydraulic patch, sliding & telescopic door options'],
+      ideal: 'Offices, meeting cabins, living-dining dividers, kitchens, studios'
+    },
+    'LED BATHROOM MIRROR': {
+      badge: 'Mirrors',
+      desc: 'Custom-sized backlit and front-lit LED bathroom mirrors crafted with 5mm moisture-resistant copper-free glass, touch dimming and optional anti-fog demisters.',
+      specs: ['Backlit halo glow or front-lit frosted border', '3-colour touch switch (warm 3000K, natural 4000K, cool 6000K)', 'Rectangle, round, oval, capsule & arch custom shapes', 'Optional anti-fog demister & slim aluminium framing'],
+      ideal: 'Master bathrooms, powder rooms, vanities, salons, hotels'
+    },
+    'BLACK GRID BOARDROOM PARTITION': {
+      badge: 'Partitions',
+      desc: 'Architectural matte black aluminium grid partition built for conference rooms and executive suites. Combines wide daylight visibility with clean acoustic separation.',
+      specs: ['Slim matte black powder-coated aluminium frame', '10mm or 12mm clear toughened safety glass', 'Integrated hinged glass door with heavy-duty closer', 'Optional acoustic drop seals & privacy film bands'],
+      ideal: 'Boardrooms, corporate meeting halls, design studios'
+    },
+    'CORPORATE CONFERENCE PARTITION': {
+      badge: 'Partitions',
+      desc: 'Floor-to-ceiling frameless toughened glass wall keeping open-plan offices bright while creating quiet meeting rooms with minimal visual hardware.',
+      specs: ['10mm / 12mm Saint-Gobain or AIS toughened glass', 'Concealed top & bottom slim aluminium U-channels', 'Silicone crystal-clear vertical butt joints', 'Hydraulic floor spring or patch-fitted glass door'],
+      ideal: 'IT offices in HITEC City, Gachibowli, Financial District'
+    },
+    'ACOUSTIC OFFICE CABIN WALL': {
+      badge: 'Partitions',
+      desc: 'Full-height acoustic office cabin glazing engineered to cut hallway noise while maintaining an open, connected workplace across executive bays.',
+      specs: ['Single 12mm toughened or double-glazed acoustic glass', 'Up to 42 dB sound attenuation with perimeter gaskets', 'Compatible with integrated Venetian blinds or films', 'Precision laser-measured on-site installation'],
+      ideal: 'Executive cabins, HR rooms, corporate corridors'
+    },
+    'GRADIENT FROSTED PARTITION': {
+      badge: 'Partitions',
+      desc: 'Modern corner office and studio partition pairing slim black frames with custom gradient striped frosted glass for stylish privacy at eye level.',
+      specs: ['10mm toughened glass with gradient architectural frosting', 'Slim matte black aluminium perimeter & corner post', 'Matching pull-handle sliding or swing glass door', 'Custom stripe density and pattern options'],
+      ideal: 'Studios, consultation rooms, designer offices, clinics'
+    },
+    'FLUTED LIVING SLIDING PARTITION': {
+      badge: 'Partitions',
+      desc: 'Synchronised top-hung fluted glass sliding partition that separates living and dining areas or kitchens without cluttering the floor with tracks.',
+      specs: ['Reeded fluted toughened glass for diffused privacy', 'Zero-floor-rail top-hung soft-close sliding track', 'Slim black anodised aluminium grid mullions', 'Customised to full ceiling height and wall width'],
+      ideal: 'Living-dining dividers, open kitchens, luxury apartments'
+    },
+    'FLUTED & RATTAN GRID SLIDER': {
+      badge: 'Partitions',
+      desc: 'Bespoke luxury sliding room divider blending vertical fluted glass panels with warm woven rattan cane insets inside a matte black geometric frame.',
+      specs: ['Custom geometric black aluminium grid layout', 'Fluted toughened glass paired with cane mesh panels', 'Smooth pocket or wall-mounted sliding mechanism', 'Hand-finished corner joints and concealed handles'],
+      ideal: 'Bungalows, villas, boutique studios, luxury living spaces'
+    },
+    'BLACK GRID KITCHEN PARTITION': {
+      badge: 'Partitions',
+      desc: 'Clear toughened glass partition in a slim matte black grid frame that locks in kitchen cooking aromas and AC cooling while keeping sightlines open.',
+      specs: ['8mm or 10mm clear toughened safety glass', 'Easy-clean powder-coated black aluminium profiles', 'L-shaped or straight counter-to-ceiling installation', 'Matching hinged or sliding kitchen entry door'],
+      ideal: 'Dry/wet kitchen dividers, studio apartments, cafés'
+    },
+    'STUDIO OFFICE GRID PARTITION': {
+      badge: 'Partitions',
+      desc: 'Architectural grid-style clear glass cabin dividing creative studios, home offices or showroom lounges with classic industrial elegance.',
+      specs: ['Slim black architectural mullions & transoms', 'Clear, tinted or fluted toughened glass infill', 'Swing door with mortise lock & architectural lever', 'Made-to-measure fabrication in 5–7 working days'],
+      ideal: 'Architect offices, boutique studios, home study rooms'
+    },
+    'GOLD PVD LIVING ROOM DIVIDER': {
+      badge: 'Partitions',
+      desc: 'Statement luxury living-foyer partition combining brushed gold PVD vertical fins with a circular tinted mirror centerpiece.',
+      specs: ['SS 304 gold PVD mirror/hairline vertical frame', 'Integrated circular designer mirror accent', 'Floor-to-ceiling concealed anchor fixing', 'Custom patterns and champagne/rose-gold finishes'],
+      ideal: 'Living room foyers, villa entrances, luxury apartments'
+    },
+    'GOLD ARCH DECORATIVE PARTITION': {
+      badge: 'Partitions',
+      desc: 'Sculptural champagne-gold metal and fluted glass screen featuring curved arches and built-in display shelves for upscale residential interiors.',
+      specs: ['Champagne-gold PVD coated structural metal frame', 'Reeded fluted glass panels for subtle light play', 'Integrated backlit or solid display ledges', 'Custom width & height built to interior drawings'],
+      ideal: 'Drawing rooms, dining partitions, hotel lobbies'
+    },
+    'HERITAGE ART & FLUTED PARTITION': {
+      badge: 'Partitions',
+      desc: 'Artisanal capsule-shaped partition combining clear fluted glass panels with custom-printed heritage artwork and woven cane roundels in gold frames.',
+      specs: ['Oval/capsule gold aluminium perimeter framing', 'Fluted toughened glass + custom digital-printed glass/panel', 'Ceiling-to-floor vertical rod anchoring', 'Ideal blend of traditional Indian art & modern glazing'],
+      ideal: 'Pooja entrances, luxury foyers, heritage-modern homes'
+    },
+    'BRONZE TEXTURED GLASS SCREEN': {
+      badge: 'Partitions',
+      desc: 'Warm bronze-framed decorative glass partition featuring geometric cross-textured privacy glass that glows softly under ambient lighting.',
+      specs: ['Textured/acid-etched decorative safety glass', 'Anodised bronze slim aluminium framing', 'High visual privacy with warm light transmission', 'Available as fixed panels, hinged doors or sliders'],
+      ideal: 'Dining dividers, dressing rooms, spa & salon cabins'
+    },
+    'CUSTOM SITE PARTITION FITTING': {
+      badge: 'Partitions',
+      desc: 'End-to-end measurement, fabrication and clean on-site fitting of commercial glass partitions by GlassStudio’s in-house installation crew.',
+      specs: ['Laser-levelled floor, wall & ceiling track alignment', 'Certified 10mm / 12mm toughened safety panels', 'Coordinated scheduling with civil & MEP teams', 'Neat silicone finishing and final cleaning before handover'],
+      ideal: 'Commercial office fit-outs, new floors, coworking hubs'
+    },
+    'DOUBLE-VANITY LED MIRROR': {
+      badge: 'Mirrors',
+      desc: 'Extra-wide LED bathroom mirror tailored for double-basin master bathrooms, featuring dual backlit + front-lit illumination and triple touch buttons.',
+      specs: ['5mm Saint-Gobain / Modiguard copper-free mirror', 'Dual front frosted LED strip + warm perimeter backlight', 'Touch dimmer, 3-colour CCT switch & anti-fog button', 'Custom widths up to 7–8 ft with concealed wall cleat'],
+      ideal: 'Master bathroom double vanities, luxury villas, hotels'
+    },
+    'OVAL DUAL-LIT LED MIRROR': {
+      badge: 'Mirrors',
+      desc: 'Designer oval LED bathroom mirror combining a warm backlit halo with a crisp front-lit LED ring, ideal for marble and stone vanity walls.',
+      specs: ['CNC-cut oval 5mm moisture-resistant mirror', '3-colour CCT (3000K / 4000K / 6000K) touch control', 'Optional anti-fog demister pad behind mirror centre', 'IP-rated sealed LED strip & concealed driver'],
+      ideal: 'Master bathrooms, powder rooms, boutique hotels'
+    },
+    'CAPSULE TOUCH LED MIRROR': {
+      badge: 'Mirrors',
+      desc: 'Sleek capsule-shaped LED bathroom mirror with slim champagne-gold border, capacitive touch controls and soft halo illumination.',
+      specs: ['Slim gold or black anodised aluminium edge trim', 'Touch on/off and stepless brightness dimming', '5mm anti-blackening mirror glass for wet zones', 'Custom heights and widths made to vanity layout'],
+      ideal: 'Fluted-tile bathrooms, powder rooms, dressing vanities'
+    },
+    'RECTANGLE BACKLIT LED MIRROR': {
+      badge: 'Mirrors',
+      desc: 'Classic tall rectangular vanity mirror combining ambient wall-wash backlighting with a bright inner front-lit rectangle for shadow-free grooming.',
+      specs: ['Custom-cut rectangular size to match basin counter', 'Warm ambient backlight + crisp front task LED', 'Wall-switch or touch-sensor control options', 'Concealed rear Z-cleat mounting for flush look'],
+      ideal: 'Modern apartments, villas, hotel suites, salons'
+    },
+    'SMART CLOCK LED MIRROR': {
+      badge: 'Mirrors',
+      desc: 'Feature-rich capsule LED bathroom mirror with integrated digital clock/temperature readout, touch dimmer and defogger for everyday convenience.',
+      specs: ['Integrated digital time & temperature display', 'Perimeter frosted front-lit LED illumination', 'Touch buttons for light colour, dimming & anti-fog', 'Moisture-sealed power unit safe for bathroom humidity'],
+      ideal: 'Master bathrooms, smart homes, dressing corners'
+    },
+    'GRID BEVELLED MIRROR WALL': {
+      badge: 'Mirrors',
+      desc: 'Architectural grid mirror feature wall crafted with individually bevelled mirror tiles inside a rounded-corner matte black aluminium frame.',
+      specs: ['Precision 12mm/15mm bevelled clear mirror panels', 'Matte black slim aluminium grid & curved corner frame', 'Instantly doubles natural light and room depth', 'Flush wall mounting with mirror-safe adhesive'],
+      ideal: 'Dining walls, living rooms, foyers, luxury salons'
+    },
+    'SMOKED BRONZE LED WARDROBE': {
+      badge: 'Wardrobes',
+      desc: 'Floor-to-ceiling smoked bronze tinted glass sliding wardrobe shutters with integrated warm LED interior lighting and slim dark profiles.',
+      specs: ['Toughened bronze tinted glass in slim black stiles', 'Smooth soft-close sliding track mechanism', 'Optional motion-sensor warm LED shelf strips', 'Concealed integrated profile handles'],
+      ideal: 'Master bedrooms, walk-in closets, dressing suites'
+    },
+    'WALK-IN GREY GLASS WARDROBE': {
+      badge: 'Wardrobes',
+      desc: 'Minimalist grey-tinted glass sliding wardrobe doors offering sleek semi-transparency that showcases organised interiors without visual clutter.',
+      specs: ['4mm / 5mm toughened grey-tinted glass shutters', 'Slim matte black anodised aluminium framing', 'Anti-jump bottom rollers & soft-close dampers', 'Custom floor-to-ceiling heights up to 9–10 ft'],
+      ideal: 'Modern bedrooms, walk-in wardrobes, studio lofts'
+    },
+    'L-SHAPED TINTED WARDROBE': {
+      badge: 'Wardrobes',
+      desc: 'Corner L-shaped openable glass wardrobe system featuring hinged tinted bronze glass shutters, concealed European hinges and warm interior LED.',
+      specs: ['Openable hinged slim-profile glass shutters', 'Soft-close European concealed hinges', 'Integrated vertical handle profiles in bronze/black', 'Matching glass drawer fronts and open display niches'],
+      ideal: 'L-shaped dressing rooms, corner bedroom wardrobes'
+    },
+    'BRONZE & FROSTED WARDROBE': {
+      badge: 'Wardrobes',
+      desc: 'Multi-panel sliding wardrobe combining smoked bronze glass with frosted privacy panels to blend display storage with concealed sections.',
+      specs: ['Mix of bronze tinted and frosted glass infills', 'Full-height slim aluminium perimeter frame', 'Synchronised quiet-glide roller hardware', 'Customisable shelf and hanging-zone backlighting'],
+      ideal: 'Bedrooms, guest suites, bespoke closet fit-outs'
+    },
+    'FLUTED & PATTERNED WARDROBE': {
+      badge: 'Wardrobes',
+      desc: 'Designer glass wardrobe pairing vertical fluted glass shutters with a decorative textured glass centre panel and warm LED strip lighting.',
+      specs: ['Fluted (reeded) + textured decorative glass options', 'Champagne, bronze or matte black aluminium profiles', 'Soft-close sliding or hinged shutter hardware', 'Fabricated to exact wardrobe carcass dimensions'],
+      ideal: 'Luxury bedrooms, boutique dressing rooms'
+    },
+    'ETCHED MIRROR SLIDING WARDROBE': {
+      badge: 'Wardrobes',
+      desc: 'Sliding wardrobe doors crafted with custom sandblasted floral mirror glass, paired with a matching bevelled/etched wall mirror.',
+      specs: ['Custom etched/frosted artwork on mirror glass', 'Smooth heavy-duty sliding wardrobe tracks', 'Brightens compact bedrooms while hiding clutter', 'Custom patterns tailored to your interior theme'],
+      ideal: 'Master bedrooms, dressing corners, apartment fit-outs'
+    },
+    'ARCHITECTURAL GLASS SWATCHES': {
+      badge: 'Glass Finishes',
+      desc: 'Complete palette of transparent, translucent frosted, lacquered opaque, tinted mirror and embossed fluted glass finishes available at GlassStudio.',
+      specs: ['Clear, low-iron extra-clear, grey & bronze tinted glass', 'Lacquered back-painted glass in custom shades', 'Clear, bronze & antique mirror options', 'Fluted, reeded, grid & embossed architectural textures'],
+      ideal: 'Wardrobes, kitchen shutters, wall panelling, partitions'
+    },
+    'TOP-RAIL BALCONY GLASS RAILING': {
+      badge: 'Railings',
+      desc: 'High-rise balcony railing system combining 12mm toughened safety glass with a sleek brushed stainless-steel top handrail for extra rigidity.',
+      specs: ['12mm toughened or 13.52mm PVB laminated glass', 'Brushed SS 304 / SS 316 slotted top handrail', 'Heavy-duty aluminium U-channel or spigot base', 'Engineered for high-rise wind loads'],
+      ideal: 'High-rise apartment balconies, terraces, decks'
+    },
+    'APARTMENT GLASS BALUSTRADES': {
+      badge: 'Railings',
+      desc: 'Continuous bottom-channel frameless balcony glass railings supplying uniform safety and modern facade elegance across multi-floor projects.',
+      specs: ['Continuous heavy extruded aluminium base shoe', '12mm clear or tinted toughened safety glass', 'Weatherproof EPDM gaskets & neat cladding cover', 'Phased project supply for builders & gated towers'],
+      ideal: 'Residential towers, gated communities, commercial decks'
+    },
+    'CLEAR TERRACE GLASS RAILINGS': {
+      badge: 'Railings',
+      desc: 'Ultra-clean frameless glass railings for villas and terraces that preserve panoramic views with polished glass edges and minimal hardware.',
+      specs: ['12mm / 15mm toughened or laminated safety glass', 'CNC-polished top edges (with or without handrail)', 'Core-drilled or surface-mounted SS 316 spigots', 'Zero rust and low maintenance outdoors'],
+      ideal: 'Villa terraces, duplex balconies, poolside decks'
+    },
+    'MULTI-FLOOR BALCONY GLAZING': {
+      badge: 'Railings',
+      desc: 'Turnkey residential facade package covering balcony glass railings and sliding terrace doors installed to builder schedules.',
+      specs: ['Coordinated balcony railing + sliding door glazing', 'High wind-load certified toughened/laminated glass', 'Dark charcoal, silver or anodised profile finishes', 'Bulk project pricing for builders across Hyderabad'],
+      ideal: 'Apartment developments, commercial-residential towers'
+    },
+    'STRUCTURAL CURTAIN GLASS FACADE': {
+      badge: 'Facades',
+      desc: 'Multi-storey commercial structural curtain wall glazing using solar-control reflective DGU glass for thermal comfort and modern elevation.',
+      specs: ['Double-glazed (DGU) solar-control reflective glass', 'Heavy-duty structural aluminium mullion/transom grid', 'Weather-sealed silicone structural glazing joints', 'Reduces indoor heat gain & HVAC load'],
+      ideal: 'Corporate buildings, tech parks, commercial complexes'
+    },
+    'SHOWROOM ELEVATION & CANOPY': {
+      badge: 'Facades',
+      desc: 'Double-height commercial showroom glass facade paired with an ACP/glass entrance canopy and frameless staircase approach railings.',
+      specs: ['12mm toughened / DGU structural facade glazing', 'Spider or heavy mullion glass elevation systems', 'Frameless toughened glass entrance ramp railings', 'High-visibility retail and corporate storefronts'],
+      ideal: 'Showrooms, corporate offices, commercial plazas'
     }
   };
 
@@ -435,6 +651,20 @@ document.addEventListener('DOMContentLoaded', () => {
       desc: "Concealed frame flush doors merging seamlessly with glass and wall surfaces."
     },
     {
+      title: "Project Gallery & Work Photos (32 Designs)",
+      keywords: "project gallery photos work portfolio designs partition mirror wardrobe railing facade",
+      category: "Gallery",
+      url: "/projects/",
+      desc: "Browse 32 real glass partition, LED bathroom mirror, wardrobe, railing and commercial facade designs."
+    },
+    {
+      title: "Glass Partition in Hyderabad",
+      keywords: "best glass partition in hyderabad partition office partition home partition living room kitchen divider frameless toughened gachibowli financial district hitec city residential",
+      category: "Partitions",
+      url: "/glass-partition-hyderabad/",
+      desc: "Best frameless, acoustic, fluted & slim aluminium glass partitions for offices and residential homes in Hyderabad."
+    },
+    {
       title: "Office Glass Partitions",
       keywords: "partition partision pertition office partition cabin meeting room corporate soundproof acoustic frameless",
       category: "Partitions",
@@ -489,6 +719,13 @@ document.addEventListener('DOMContentLoaded', () => {
       category: "Shower",
       url: "/shower-enclosure-hyderabad/",
       desc: "Luxury walk-in frameless shower cubicles with water-deflector magnetic seals and brass fittings."
+    },
+    {
+      title: "LED Bathroom Mirror in Hyderabad",
+      keywords: "led bathroom mirror led mirror backlit vanity mirror touch sensor anti fog round oval arch mirror hyderabad gachibowli financial district hitec city kokapet residency",
+      category: "Mirrors",
+      url: "/led-bathroom-mirror-hyderabad/",
+      desc: "Custom-sized backlit & front-lit LED bathroom mirrors with touch switch, 3-colour light & anti-fog options."
     },
     {
       title: "Balcony & Staircase Glass Railings",
@@ -567,10 +804,24 @@ document.addEventListener('DOMContentLoaded', () => {
     },
     {
       title: "Glass Work in Gachibowli",
-      keywords: "gachibowli dlf cybercity financial district nanakramguda telecom nagar waverock office partition gachibowli",
+      keywords: "best glass gachibowli dlf cybercity financial district near financial district nanakramguda telecom nagar waverock office partition gachibowli residency",
       category: "Locations",
       url: "/glass-work-gachibowli/",
-      desc: "Office glass partitions, toughened doors, and shower cubicles in Gachibowli & Financial District."
+      desc: "Office glass partitions, toughened doors, LED mirrors and shower cubicles in Gachibowli & Financial District."
+    },
+    {
+      title: "Glass Work in & Near Financial District",
+      keywords: "financial district near financial district nanakramguda waverock gachibowli residency apartment villa best glass partition",
+      category: "Locations",
+      url: "/glass-work-financial-district/",
+      desc: "Corporate glass partitions and residential apartment/villa glazing in Financial District & Nanakramguda."
+    },
+    {
+      title: "Residential, Apartment & Villa Glass Work (Kokapet, Narsingi, Tellapur)",
+      keywords: "residency residential apartment villa gated community kokapet narsingi tellapur puppalaguda fluted partition led mirror wardrobe",
+      category: "Locations",
+      url: "/glass-work-kokapet/",
+      desc: "Living-dining glass partitions, LED bathroom mirrors, shower cubicles & tinted wardrobes for homes & villas."
     },
     {
       title: "Glass Work in HITEC City & Madhapur",
@@ -638,16 +889,17 @@ document.addEventListener('DOMContentLoaded', () => {
 
     let html = `<div class="text-muted small mb-2 fw-semibold">Found ${matches.length} solutions for "${safeQuery}":</div>`;
     matches.forEach(item => {
+      const targetUrl = resolveSiteUrl(item.url);
       const waLink = `https://api.whatsapp.com/send?phone=+919266472817&text=Hi%20GlassStudio,%20I%20need%20details%20about%20${encodeURIComponent(item.title)}`;
       const viewBtn = item.product
         ? `<button type="button" class="btn btn-sm btn-outline-dark px-3 py-1" data-search-product="${escapeHtml(item.product)}">View Details</button>`
-        : `<a href="${item.url}" class="btn btn-sm btn-outline-dark px-3 py-1" data-search-link>${item.url.startsWith('#') ? 'Go to Section' : 'View Page'}</a>`;
+        : `<a href="${targetUrl}" class="btn btn-sm btn-outline-dark px-3 py-1" data-search-link>${item.url.startsWith('#') ? 'Go to Section' : 'View Page'}</a>`;
       html += `
         <div class="search-result-item d-flex align-items-center justify-content-between flex-wrap gap-2">
           <div>
             <div class="d-flex align-items-center gap-2 mb-1">
               <span class="search-result-badge">${item.category}</span>
-              <a href="${item.url}" class="fw-bold text-dark text-decoration-none" data-search-link>${item.title}</a>
+              <a href="${targetUrl}" class="fw-bold text-dark text-decoration-none" data-search-link>${item.title}</a>
             </div>
             <p class="text-muted small mb-0">${item.desc}</p>
           </div>
