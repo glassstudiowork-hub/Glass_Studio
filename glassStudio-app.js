@@ -838,6 +838,20 @@ document.addEventListener('DOMContentLoaded', () => {
       desc: "Luxury frameless shower cubicles, 12mm balcony glass railings, and fluted partitions in Banjara Hills."
     },
     {
+      title: "Profile Glass Systems & Aluminium Fabrication Hyderabad",
+      keywords: "profile glass systems hyderabad aluminium fabrication slim black profile champagne bronze shutter partition",
+      category: "Profiles",
+      url: "/aluminium-partition-hyderabad/",
+      desc: "Slim architectural profile glass systems and custom aluminium fabrication across Hyderabad."
+    },
+    {
+      title: "Toughened Glass Doors Hyderabad",
+      keywords: "toughened glass doors hyderabad frameless door swing sliding patch fitting hydraulic door",
+      category: "Doors",
+      url: "/glass-door-installation-hyderabad/",
+      desc: "10mm and 12mm toughened safety glass doors with hydraulic floor springs and slim profiles."
+    },
+    {
       title: "Glass Work in Manikonda & West Hyderabad",
       keywords: "manikonda kokapet puppalguda narsingi shaikpet tolichowki workshop fabrication glass studio",
       category: "Locations",
