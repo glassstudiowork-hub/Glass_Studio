@@ -817,11 +817,11 @@ document.addEventListener('DOMContentLoaded', () => {
       desc: "Corporate glass partitions and residential apartment/villa glazing in Financial District & Nanakramguda."
     },
     {
-      title: "Residential, Apartment & Villa Glass Work (Kokapet, Narsingi, Tellapur)",
-      keywords: "residency residential apartment villa gated community kokapet narsingi tellapur puppalaguda fluted partition led mirror wardrobe",
+      title: "Residential, Apartment & Villa Glass Work (Mokila, Tellapur, Kollur, Kokapet & More)",
+      keywords: "residency residential apartment villa gated community mokila tellapur kollur kokapet gandipet narsingi manchirevula kismatpur bandlaguda jagir kompally bachupally tukkuguda puppalaguda fluted partition led mirror wardrobe",
       category: "Locations",
       url: "/glass-work-kokapet/",
-      desc: "Living-dining glass partitions, LED bathroom mirrors, shower cubicles & tinted wardrobes for homes & villas."
+      desc: "Living-dining glass partitions, LED bathroom mirrors, shower cubicles, balcony railings & tinted wardrobes for villas and gated communities."
     },
     {
       title: "Glass Work in HITEC City & Madhapur",
