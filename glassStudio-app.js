@@ -708,7 +708,7 @@ document.addEventListener('DOMContentLoaded', () => {
     },
     {
       title: "Custom Glass Work Near Me (Hyderabad)",
-      keywords: "glass work near me custom glass work glash work gass shop repair table top shelves cut to size",
+      keywords: "professional glass solution solutions glass work near me custom glass work glash work gass shop repair table top shelves cut to size",
       category: "Glass Work",
       url: "/custom-glass-work-hyderabad/",
       desc: "Fast custom glass cutting, beveling, polishing, and on-site fitting across Hyderabad."
