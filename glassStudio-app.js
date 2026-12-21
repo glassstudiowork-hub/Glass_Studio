@@ -296,6 +296,12 @@ document.addEventListener('DOMContentLoaded', () => {
       specs: ['10mm / 12mm toughened or acoustic double-glazed glass', 'Clear, fluted (reeded), frosted or tinted finishes', 'Slim black, bronze or silver aluminium profiles', 'Swing, hydraulic patch, sliding & telescopic door options'],
       ideal: 'Offices, meeting cabins, living-dining dividers, kitchens, studios'
     },
+    'ALUMINUM OFFICE PARTITIONS': {
+      badge: 'Partitions',
+      desc: 'Slim-profile aluminium office partitions engineered for corporate cabins, conference rooms, and workspaces across Hyderabad. Combines sturdy anodised or powder-coated frames with 10mm/12mm toughened glass.',
+      specs: ['Slim matte black, silver or bronze aluminium frames', '10mm / 12mm clear, frosted or fluted toughened glass', 'Acoustic perimeter seals for quiet meeting cabins', 'Matching swing, hydraulic patch or sliding doors'],
+      ideal: 'Corporate offices, manager cabins, boardrooms, coworking spaces'
+    },
     'LED BATHROOM MIRROR': {
       badge: 'Mirrors',
       desc: 'Custom-sized backlit and front-lit LED bathroom mirrors crafted with 5mm moisture-resistant copper-free glass, touch dimming and optional anti-fog demisters.',
@@ -493,6 +499,114 @@ document.addEventListener('DOMContentLoaded', () => {
       desc: 'Double-height commercial showroom glass facade paired with an ACP/glass entrance canopy and frameless staircase approach railings.',
       specs: ['12mm toughened / DGU structural facade glazing', 'Spider or heavy mullion glass elevation systems', 'Frameless toughened glass entrance ramp railings', 'High-visibility retail and corporate storefronts'],
       ideal: 'Showrooms, corporate offices, commercial plazas'
+    },
+    'FLUTED BATHROOM ENTRY DOORS': {
+      badge: 'Shower & Fluted',
+      desc: 'Double fluted glass pivot doors in slim matte black aluminium framing that bring warm diffused light into modern bathrooms.',
+      specs: ['10mm reeded fluted toughened safety glass', 'Slim matte black anodised aluminium stiles', 'Concealed top & bottom pivot hinges', 'Moisture-safe gaskets and minimal handles'],
+      ideal: 'Master bathroom entries, powder rooms, spa suites'
+    },
+    'FULL-WALL FLUTED BATH PARTITION': {
+      badge: 'Shower & Fluted',
+      desc: 'Floor-to-ceiling reeded glass partition with integrated swing door separating bedroom and freestanding bathtub zones.',
+      specs: ['Full-height fluted toughened glass panels', 'Slim black aluminium perimeter & door frame', 'Privacy-preserving vertical rib texture', 'Custom-measured for ensuite layouts'],
+      ideal: 'Master suites, luxury apartments, boutique hotels'
+    },
+    'CURVED GOLD FLUTED SHOWER': {
+      badge: 'Shower & Fluted',
+      desc: 'Arched brushed-gold fluted glass privacy screen paired with a walk-in fluted shower enclosure for luxury marble bathrooms.',
+      specs: ['Custom curved-top brushed-gold aluminium frame', '8mm / 10mm fluted toughened safety glass', 'Anti-limescale easy-clean glass option', 'Matched gold support bar and fittings'],
+      ideal: 'Luxury villas, duplex bathrooms, designer suites'
+    },
+    'ARCHED FLUTED WALK-IN SHOWER': {
+      badge: 'Shower & Fluted',
+      desc: 'Minimalist arched-top fluted toughened glass walk-in shower screen that adds soft architectural curves to bright bathrooms.',
+      specs: ['CNC-cut arched fluted toughened glass', 'Slim champagne or chrome perimeter channel', 'Open walk-in splash protection', 'Custom width and arch radius'],
+      ideal: 'Modern bathrooms, villas, boutique hotels'
+    },
+    'CHAMPAGNE GOLD FLUTED SHOWER': {
+      badge: 'Shower & Fluted',
+      desc: 'Frameless fluted toughened glass shower cubicle with brushed brass hinges and pull handle for warm, understated luxury.',
+      specs: ['10mm fluted toughened safety glass', 'Solid brass / SS 304 brushed gold hinges', 'Water-deflector magnetic bottom & wall seals', 'Custom hinged door + fixed inline panel'],
+      ideal: 'Master bathrooms, villas, luxury renovations'
+    },
+    'BLACK FRAME FLUTED ENSUITE': {
+      badge: 'Shower & Fluted',
+      desc: 'Matte black slim-profile fluted glass partition separating the master bedroom from the ensuite bathtub and dressing area.',
+      specs: ['Slim black powder-coated aluminium framing', 'Vertical fluted toughened glass panels', 'Maximises daylight while keeping privacy', 'Custom-fitted floor-to-ceiling'],
+      ideal: 'Master bedrooms, ensuite bathrooms, dressing zones'
+    },
+    'GOLD BI-FOLD FLUTED SHOWER': {
+      badge: 'Shower & Fluted',
+      desc: 'Space-saving bi-fold fluted glass shower door in satin champagne-gold aluminium frame, ideal for compact or designer bathrooms.',
+      specs: ['Smooth folding bi-fold hinge mechanism', 'Satin champagne-gold slim aluminium frame', 'Fluted toughened safety glass', 'Maximises entry clearance in tight spaces'],
+      ideal: 'Compact luxury bathrooms, guest baths, apartments'
+    },
+    'BLACK GRID FLUTED BATH SLIDER': {
+      badge: 'Shower & Fluted',
+      desc: 'Slim black aluminium grid sliding door with vertical fluted glass for vanity and bathroom entries without door-swing clearance.',
+      specs: ['Top-hung soft-close sliding track', 'Matte black aluminium grid mullions', 'Fluted toughened glass for diffused privacy', 'Zero bottom floor track trip hazard'],
+      ideal: 'Vanity entries, ensuite bathrooms, dressing rooms'
+    },
+    'ANGLED FLUTED BATH ENCLOSURE': {
+      badge: 'Shower & Fluted',
+      desc: 'Faceted multi-panel black grid fluted glass enclosure wrapping a freestanding bathtub or spa corner.',
+      specs: ['Custom angled multi-panel aluminium grid', 'Fluted toughened safety glass', 'Integrated hinged access door', 'Tailored to curved or corner bath layouts'],
+      ideal: 'Luxury villa spa baths, penthouses, boutique hotels'
+    },
+    'BRONZE FLUTED SHOWER & VANITY': {
+      badge: 'Shower & Fluted',
+      desc: 'Tinted bronze fluted glass doors and shower enclosure paired with warm bronze profiles for moody, contemporary bathrooms.',
+      specs: ['Bronze-tinted fluted toughened glass', 'Anodised bronze slim aluminium frames', 'Coordinated shower & vanity partition', 'Moisture-resistant hardware & seals'],
+      ideal: 'Contemporary master baths, villas, hotels'
+    },
+    'SLIDING FLUTED SHOWER CUBICLE': {
+      badge: 'Shower & Fluted',
+      desc: 'Wall-to-wall black-framed sliding fluted glass shower enclosure with horizontal towel bar handle.',
+      specs: ['10mm fluted toughened glass', 'Smooth stainless-steel top roller track', 'Matte black perimeter & horizontal pull bar', 'Anti-leak bottom threshold & seals'],
+      ideal: 'Modern apartments, master bathrooms, guest baths'
+    },
+    'FLUTED WARDROBE & BATH DOOR': {
+      badge: 'Shower & Fluted',
+      desc: 'Fluted glass sliding doors in matte black grid frames connecting walk-in wardrobes and luxury ensuite bathrooms.',
+      specs: ['Synchronised fluted glass sliding panels', 'Slim matte black aluminium framing', 'Coordinated with wardrobe & vanity finishes', 'Custom ceiling-height fabrication'],
+      ideal: 'Walk-in closets, ensuite bathrooms, luxury suites'
+    },
+    'DARK MARBLE FLUTED SHOWER': {
+      badge: 'Shower & Fluted',
+      desc: 'Fixed matte black fluted glass shower screen complementing dark veined marble walls and matte black fixtures.',
+      specs: ['10mm fluted toughened safety glass', 'Matte black slim U-channel wall & floor fixing', 'Open walk-in wet-zone splash guard', 'Easy-clean hydrophobic coating option'],
+      ideal: 'Dark-stone bathrooms, modern villas, penthouses'
+    },
+    'LAMINATED GLASS WORKS': {
+      badge: 'Glass Work',
+      desc: 'PVB laminated safety glass engineered for high-rise balcony railings, skylights, acoustic office cabins, and commercial facades across Hyderabad.',
+      specs: ['11.52mm / 13.52mm toughened PVB laminated glass', 'Holds together safely even if impacted', 'Superior UV & acoustic sound reduction', 'Clear, frosted, tinted & fabric-interlayer options'],
+      ideal: 'Balcony railings, skylights, acoustic cabins, facades'
+    },
+    'GLASS DOOR INSTALLATION': {
+      badge: 'Doors',
+      desc: 'End-to-end measurement, fabrication, and installation of frameless patch-fitted, sliding, telescopic, and swing glass doors for homes and offices.',
+      specs: ['10mm / 12mm ISI-marked toughened safety glass', 'Dorma / Ozone / Hafele hydraulic floor springs & rollers', 'Matte black, brass, chrome & bronze hardware', '24–48 hr site measurement across Hyderabad'],
+      ideal: 'Office entrances, living rooms, balconies, showrooms'
+    },
+    'SHOWER GLASS ENCLOSURE': {
+      badge: 'Shower & Fluted',
+      desc: 'Custom-made frameless and semi-frameless shower glass enclosures built to keep bathrooms dry, bright, and easy to clean.',
+      specs: ['8mm / 10mm clear, frosted or fluted toughened glass', 'SS 304 / solid brass rustproof hinges & handles', 'Anti-leak magnetic & water-deflector seals', 'Corner, L-shaped, sliding & walk-in layouts'],
+      ideal: 'Master bathrooms, villas, apartments, hotels'
+    },
+    'STOREFRONT GLASS WORKS': {
+      badge: 'Facades',
+      desc: 'High-visibility 12mm toughened retail storefront glass, showroom entrances, and spider glazing systems installed across Hyderabad.',
+      specs: ['12mm clear or low-iron extra-clear toughened glass', 'Patch-fitted double/single entrance doors with floor locks', 'Heavy-duty top & bottom aluminium channels', 'Fast turnaround for retail & showroom fit-outs'],
+      ideal: 'Retail showrooms, cafés, clinics, commercial plazas'
+    },
+    'GOLD-FRAMED FLUTED SHOWER': {
+      badge: 'Shower & Fluted',
+      desc: 'Slim brushed-gold perimeter framed fluted glass walk-in partition for bright, airy spa bathrooms.',
+      specs: ['Brushed-gold slim aluminium perimeter frame', 'Vertical fluted toughened glass', 'Clean siliconed floor & wall mounting', 'Custom width and height'],
+      ideal: 'Bright spa bathrooms, villas, luxury apartments'
     }
   };
 
@@ -658,6 +772,13 @@ document.addEventListener('DOMContentLoaded', () => {
       desc: "Browse 32 real glass partition, LED bathroom mirror, wardrobe, railing and commercial facade designs."
     },
     {
+      title: "Aluminum Office Partitions",
+      keywords: "aluminum office partitions aluminium office partition slim profile cabin conference room hyderabad",
+      category: "Partitions",
+      url: "/aluminium-partition-hyderabad/",
+      desc: "Slim-profile aluminium office cabins and meeting rooms with 10mm/12mm toughened glass."
+    },
+    {
       title: "Glass Partition in Hyderabad",
       keywords: "best glass partition in hyderabad partition office partition home partition living room kitchen divider frameless toughened gachibowli financial district hitec city residential",
       category: "Partitions",
@@ -693,6 +814,13 @@ document.addEventListener('DOMContentLoaded', () => {
       desc: "Architectural fluted textured glass and frosted privacy partitions for homes and offices."
     },
     {
+      title: "Laminated Glass Works Hyderabad",
+      keywords: "laminated glass works pvb laminated safety glass acoustic railing skylight canopy hyderabad",
+      category: "Glass Work",
+      url: "/toughened-glass-hyderabad/",
+      desc: "PVB laminated safety glass for balconies, skylights, acoustic cabins and commercial facades."
+    },
+    {
       title: "Toughened Safety Glass (10mm / 12mm)",
       keywords: "glass work gass work toughened glass tempered glass safety glass saint gobain ais cut to size",
       category: "Glass Work",
@@ -714,11 +842,11 @@ document.addEventListener('DOMContentLoaded', () => {
       desc: "Fast custom glass cutting, beveling, polishing, and on-site fitting across Hyderabad."
     },
     {
-      title: "Frameless Shower Cubicles & Enclosures",
-      keywords: "shower cubicle shower enclosure bathroom glass partition walk in shower 90 degree shower brass hardware",
+      title: "Frameless & Fluted Glass Shower Cubicles",
+      keywords: "shower cubicle shower enclosure fluted glass shower reeded glass gold black bi-fold arched walk in bathroom glass partition 90 degree shower brass hardware",
       category: "Shower",
       url: "/shower-enclosure-hyderabad/",
-      desc: "Luxury walk-in frameless shower cubicles with water-deflector magnetic seals and brass fittings."
+      desc: "Luxury walk-in frameless & fluted glass shower cubicles with gold/black frames and magnetic seals."
     },
     {
       title: "LED Bathroom Mirror in Hyderabad",
