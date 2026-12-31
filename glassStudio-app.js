@@ -602,6 +602,60 @@ document.addEventListener('DOMContentLoaded', () => {
       specs: ['12mm clear or low-iron extra-clear toughened glass', 'Patch-fitted double/single entrance doors with floor locks', 'Heavy-duty top & bottom aluminium channels', 'Fast turnaround for retail & showroom fit-outs'],
       ideal: 'Retail showrooms, cafés, clinics, commercial plazas'
     },
+    'OPENABLE BATHROOM PARTITION': {
+      badge: 'Shower & Fluted',
+      desc: '10mm toughened hinged bathroom glass door with SS 304 hardware and magnetic seals to keep wet and dry zones separate.',
+      specs: ['10mm Saint-Gobain / AIS toughened glass', 'SS 304 rustproof hydraulic/pivot hinges', 'Anti-leak magnetic & water-deflector seals', 'Custom-measured for Hyderabad bathrooms'],
+      ideal: 'Master bathrooms, apartments, villas'
+    },
+    'CLEAR VISTA BATHROOM PARTITION': {
+      badge: 'Shower & Fluted',
+      desc: 'Crystal-clear frameless shower enclosure engineered for bright, spacious bathrooms with minimal visual hardware.',
+      specs: ['10mm clear or low-iron extra-clear glass', 'Concealed wall clamps & sleek support bar', 'Optional nano anti-limescale coating', 'Precision laser site measurement'],
+      ideal: 'Modern apartments, luxury villas, hotels'
+    },
+    'CORNER L-TYPE SHOWER PARTITION': {
+      badge: 'Shower & Fluted',
+      desc: '90-degree L-shaped frameless toughened glass corner shower cubicle maximising space in square or corner bathroom layouts.',
+      specs: ['90-degree corner fixed + hinged glass panels', '10mm toughened safety glass', 'Brass / SS 304 corner clamps & hinges', 'Watertight magnetic corner closure'],
+      ideal: 'Corner bathrooms, apartments, guest baths'
+    },
+    'FIXED GLASS SHOWER PARTITION': {
+      badge: 'Shower & Fluted',
+      desc: 'Minimal walk-in fixed toughened glass splash screen with slim wall U-channel for open-entry shower zones.',
+      specs: ['10mm toughened safety glass panel', 'Slim chrome, matte black or gold U-channel', 'Optional stabiliser bar for wide panels', 'Zero moving parts, easy to clean'],
+      ideal: 'Walk-in showers, compact bathrooms, villas'
+    },
+    'GOLDEN OPENABLE BATHROOM PARTITION': {
+      badge: 'Shower & Fluted',
+      desc: 'Luxury brushed-gold hardware openable shower partition with 10mm toughened glass for warm, upscale bathroom interiors.',
+      specs: ['Brushed-gold PVD SS 304 hinges & handle', '10mm clear or frosted toughened glass', 'Matching gold support bar & floor threshold', 'Anti-leak magnetic door seal'],
+      ideal: 'Luxury villas, duplexes, designer bathrooms'
+    },
+    'OPENABLE GLASS SHOWER PARTITION': {
+      badge: 'Shower & Fluted',
+      desc: 'Wall-to-wall hinged shower enclosure with inline fixed panel and anti-leak gaskets, custom-fitted to your bathroom.',
+      specs: ['Hinged door + inline fixed panel', '8mm / 10mm toughened safety glass', 'Chrome, black or brass hardware options', '5–7 day fabrication & installation'],
+      ideal: 'Alcove bathrooms, apartments, renovations'
+    },
+    'OPENABLE BATHROOM PARTITION HYDERABAD': {
+      badge: 'Shower & Fluted',
+      desc: 'Custom-measured swing shower door partition built for Hyderabad apartments & villas with durable rustproof fittings.',
+      specs: ['10mm toughened safety glass', 'Smooth 90°/180° swing hinges', 'Water-deflector bottom sweep', '24–48 hr site visit across Hyderabad'],
+      ideal: 'Apartments, villas, independent homes'
+    },
+    'SLIDING SHOWER GLASS PARTITION': {
+      badge: 'Shower & Fluted',
+      desc: 'Space-saving SS 304 top-track sliding shower door ideal for bathrooms where a hinged door swing is tight.',
+      specs: ['10mm toughened safety glass', 'Smooth SS 304 top roller bar & quiet rollers', 'Anti-jump bottom guide & splash seals', 'Chrome or matte black track finish'],
+      ideal: 'Compact bathrooms, master baths, hotels'
+    },
+    'FRAMELESS SHOWER CUBICLE HYDERABAD': {
+      badge: 'Shower & Fluted',
+      desc: 'Modern frameless toughened glass shower cubicle with clean architectural hardware and watertight seals.',
+      specs: ['10mm toughened glass', 'SS 304 / solid brass hardware', 'Customised to exact tile-to-tile size', 'Clean silicone finishing'],
+      ideal: 'Master bathrooms, villas, gated communities'
+    },
     'GOLD-FRAMED FLUTED SHOWER': {
       badge: 'Shower & Fluted',
       desc: 'Slim brushed-gold perimeter framed fluted glass walk-in partition for bright, airy spa bathrooms.',
